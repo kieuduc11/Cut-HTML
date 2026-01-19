@@ -1,0 +1,114 @@
+html {
+  font-size: 62.5%;
+  font-family: Roboto;
+}
+
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 1.6rem;
+}
+
+.red {
+  border: 1px solid red;
+}
+
+.green {
+  border: 1px solid green;
+}
+
+.banner {
+  height: 86.5rem;
+  background: url(./img/banner.jpg) center center no-repeat;
+  padding: 0 20rem;
+}
+
+.about-sign-in {
+  height: 8rem;
+  width: 100%;
+  padding-top: 2.5rem;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 3rem;
+  text-transform: uppercase;
+}
+
+.about,
+.sign-in {
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+.about:hover,
+.sign-in:hover {
+  text-decoration: underline;
+}
+
+.about {
+  color: #283238;
+}
+
+.sign-in {
+  color: #8bc34a;
+  border: 2px solid #8bc34a;
+  padding: 1rem 2rem;
+  border-radius: 2rem;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15rem;
+}
+
+.icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25rem;
+  margin-top: 5rem;
+  font-size: 3.6rem;
+}
+
+.icon-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.icon-item img {
+  width: 5.2rem;
+  height: 4.8rem;
+  margin-bottom: 1.2rem;
+}
+
+.text-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 5rem;
+}
+
+.text-button p {
+  font-style: italic;
+  font-size: 1.8rem;
+}
+
+.text-button .start-btn {
+  border-radius: 10rem;
+  background: linear-gradient(311.12deg, #b4ec51 0%, #429321 100%);
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  letter-spacing: 1.33px;
+  line-height: 4rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  height: 4rem;
+  width: 14.4rem;
+  text-align: center;
+  margin-top: 1rem;
+}
